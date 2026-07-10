@@ -25,9 +25,14 @@ def _worst_experience_cluster(experience_clustered: pd.DataFrame) -> int:
     return int(score.idxmax())
 
 
-def compute_scores(engagement_clustered: pd.DataFrame, experience_clustered: pd.DataFrame,
-                    engagement_scaler: StandardScaler, experience_scaler: StandardScaler,
-                    engagement_km: KMeans, experience_km: KMeans) -> pd.DataFrame:
+def compute_scores(
+    engagement_clustered: pd.DataFrame,
+    experience_clustered: pd.DataFrame,
+    engagement_scaler: StandardScaler,
+    experience_scaler: StandardScaler,
+    engagement_km: KMeans,
+    experience_km: KMeans,
+) -> pd.DataFrame:
     eng_metrics = ["Sessions Frequency", "Total Duration (ms)", "Total Traffic (Bytes)"]
     exp_metrics = ["Avg TCP Retrans (Bytes)", "Avg RTT (ms)", "Avg Throughput (kbps)"]
 

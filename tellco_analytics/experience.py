@@ -8,7 +8,9 @@ from sklearn.cluster import KMeans
 def aggregate_experience(df: pd.DataFrame) -> pd.DataFrame:
     """Per-customer aggregation of TCP retrans, RTT, throughput, handset type."""
     df = df.copy()
-    df["TCP Retrans (Bytes)"] = df["TCP DL Retrans. Vol (Bytes)"].fillna(0) + df["TCP UL Retrans. Vol (Bytes)"].fillna(0)
+    df["TCP Retrans (Bytes)"] = (
+        df["TCP DL Retrans. Vol (Bytes)"].fillna(0) + df["TCP UL Retrans. Vol (Bytes)"].fillna(0)
+    )
     df["RTT (ms)"] = df[["Avg RTT DL (ms)", "Avg RTT UL (ms)"]].mean(axis=1)
     df["Throughput (kbps)"] = df[["Avg Bearer TP DL (kbps)", "Avg Bearer TP UL (kbps)"]].mean(axis=1)
 
