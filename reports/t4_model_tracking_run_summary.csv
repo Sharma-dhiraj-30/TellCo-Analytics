@@ -1,0 +1,2 @@
+run_id,code_version,start_time,end_time,duration_sec,source,model_type,rmse,r2
+7758fe69a3624cbd8e8ae468692b6607,7e91d204754d,2026-07-07T01:28:47.438955,2026-07-07T01:28:59.500564,12.06160831451416,scripts/track_model.py,LinearRegression,4.893962608668807e-16,1.0

@@ -1,0 +1,71 @@
+{
+  "user_overview__v1": {
+    "name": "user_overview",
+    "version": "v1",
+    "description": "Task 1 per-user aggregated overview features",
+    "columns": [
+      "MSISDN/Number",
+      "xDR Sessions",
+      "Total Duration (ms)",
+      "Total DL (Bytes)",
+      "Total UL (Bytes)",
+      "Total Social Media (Bytes)",
+      "Total Google (Bytes)",
+      "Total Email (Bytes)",
+      "Total Youtube (Bytes)",
+      "Total Netflix (Bytes)",
+      "Total Gaming (Bytes)",
+      "Total Other (Bytes)",
+      "Total Data Volume (Bytes)"
+    ],
+    "n_rows": 106856,
+    "path": "/home/claude/project/reports/../feature_store_data/user_overview__v1.csv",
+    "created_at": "2026-07-07T01:25:44.254594+00:00"
+  },
+  "engagement_features__v1": {
+    "name": "engagement_features",
+    "version": "v1",
+    "description": "Task 2 engagement metrics + cluster labels",
+    "columns": [
+      "MSISDN/Number",
+      "Sessions Frequency",
+      "Total Duration (ms)",
+      "Total Traffic (Bytes)",
+      "engagement_cluster"
+    ],
+    "n_rows": 106856,
+    "path": "/home/claude/project/reports/../feature_store_data/engagement_features__v1.csv",
+    "created_at": "2026-07-07T01:25:44.600420+00:00"
+  },
+  "experience_features__v1": {
+    "name": "experience_features",
+    "version": "v1",
+    "description": "Task 3 experience metrics + cluster labels",
+    "columns": [
+      "MSISDN/Number",
+      "Avg TCP Retrans (Bytes)",
+      "Avg RTT (ms)",
+      "Avg Throughput (kbps)",
+      "Handset Type",
+      "experience_cluster"
+    ],
+    "n_rows": 106856,
+    "path": "/home/claude/project/reports/../feature_store_data/experience_features__v1.csv",
+    "created_at": "2026-07-07T01:25:45.102302+00:00"
+  },
+  "satisfaction_scores__v1": {
+    "name": "satisfaction_scores",
+    "version": "v1",
+    "description": "Task 4 engagement/experience/satisfaction scores + cluster",
+    "columns": [
+      "MSISDN/Number",
+      "engagement_score",
+      "experience_score",
+      "satisfaction_score",
+      "satisfaction_cluster"
+    ],
+    "n_rows": 106856,
+    "path": "/home/claude/project/reports/../feature_store_data/satisfaction_scores__v1.csv",
+    "created_at": "2026-07-07T01:25:45.672197+00:00"
+  }
+}
